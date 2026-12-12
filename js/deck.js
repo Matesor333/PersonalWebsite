@@ -6,20 +6,40 @@
     const t = I18N.t;
 
     // ---- render data-driven blocks
-    const {chips, link, venture} = R;
+    const {chips, link, venture, report} = R;
 
     $('#ventures-list').forEach(el => { el.innerHTML = VENTURES.map(v => venture(v)).join(''); });
 
     $('#side-list').forEach(el => {
-        el.innerHTML = SIDE_PROJECTS.map(p => `
+        el.innerHTML = SIDE_PROJECTS.map((p, i) => `
         <article class="side" data-r>
             ${p.img ? `<img src="${p.img}" alt="${p.alt}" loading="lazy">` : ''}
             <h3>${p.name}</h3>
             <p>${p.desc}</p>
             <ul class="chips">${chips(p.stack)}</ul>
+            ${p.zoom ? `<p><button type="button" class="pill-btn" data-zoom="${i}">${p.zoom.label}</button></p>` : ''}
             ${p.link ? `<p>${link(p.link)}</p>` : ''}
         </article>`).join('');
     });
+
+    // One shared modal on the same page: opens an image with a short explanation, closes on Esc, backdrop or button.
+    const zoomBtns = $('[data-zoom]');
+    if (zoomBtns.length) {
+        const dlg = document.createElement('dialog');
+        dlg.className = 'zoom';
+        dlg.innerHTML = `<button type="button" class="zoom-close" aria-label="${t('js.close', 'Close')}">×</button>
+            <h3></h3><p></p>`;
+        const img = new Image();
+        dlg.append(img);
+        document.body.append(dlg);
+        const [h, txt] = [dlg.querySelector('h3'), dlg.querySelector('p')];
+        dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.zoom-close')) dlg.close(); });
+        zoomBtns.forEach(b => b.addEventListener('click', () => {
+            const z = SIDE_PROJECTS[b.dataset.zoom].zoom;
+            h.textContent = z.title; txt.textContent = z.text; img.src = z.src; img.alt = z.alt;
+            dlg.showModal();
+        }));
+    }
 
     // Course rows: collapsed to name + grade, open to what I learned.
     const course = c => !(c.desc || c.learned || c.outcomes) ? `
@@ -30,6 +50,7 @@
                 <p>${c.desc}</p>
                 ${c.learned ? `<p>${c.learned}</p>` : ''}
                 ${c.outcomes ? `<ul class="chips">${chips(c.outcomes)}</ul>` : ''}
+                ${report(c)}
                 ${c.onRequest ? `<p class="on-request">${t('js.request', 'Report and code available on request.')} <a class="arrow-link" href="https://www.linkedin.com/in/matus-illith" target="_blank" rel="noopener noreferrer">${t('js.request.cta', 'Message me on LinkedIn')}<span aria-hidden="true">↗</span></a></p>` : ''}
             </div>
         </details>`;

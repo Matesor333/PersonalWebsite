@@ -351,7 +351,7 @@ window.EDU_RGU = [
    {
     "name": "Information Risk and Security Management",
     "area": ["security"],
-    "onRequest": true,
+    "report": "plans/Anonymised_Assessment_3114.pdf",
     "desc": "Strategies for identifying, assessing, and mitigating information security risks in organizations",
     "grade": "A",
     "learned": "Focused on identifying, assessing, and managing information security risks while aligning technical controls with business needs. Studied risk assessment frameworks, security policies, and mitigation strategies (aligned with industry practices like NIST).",
@@ -406,21 +406,6 @@ window.EDU_RGU = [
      "Constraint satisfaction",
      "Rule‑based reasoning",
      "Problem decomposition"
-    ]
-   },
-   {
-    "name": "Software Security and Malware Analysis",
-    "area": ["security"],
-    "desc": "Techniques for identifying vulnerabilities, analyzing malicious software, and implementing secure coding practices",
-    "grade": "A",
-    "learned": "Explored secure coding principles and approaches for assessing software security. Introduced static/dynamic analysis and fundamentals of malware analysis and basic reverse engineering.",
-    "outcomes": [
-     "Secure coding",
-     "Vulnerability assessment",
-     "Static analysis",
-     "Dynamic analysis",
-     "Reverse engineering basics",
-     "Threat modelling"
     ]
    },
    {

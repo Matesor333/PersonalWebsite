@@ -31,5 +31,9 @@ window.R = (() => {
             </div>
         </article>`;
     };
-    return {val, chips, link, venture};
+    // A course's own written report (PDF) opens in a new tab.
+    const report = c => c.report ? `
+        <p class="report">${t('js.report.note', 'My assessment for this module: a risk register, security policies including a BYOD policy, and a revised security roadmap for a small UK SaaS company.')}</p>
+        <p><a class="pill-btn" href="${c.report}" target="_blank" rel="noopener noreferrer">${t('js.report.cta', 'Read the assessment (PDF)')} <span aria-hidden="true">↗</span></a></p>` : '';
+    return {val, chips, link, venture, report};
 })();

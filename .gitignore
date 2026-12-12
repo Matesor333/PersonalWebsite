@@ -1,0 +1,21 @@
+# AI tooling and local settings
+.agents/
+.claude/
+.codex/
+.impeccable/
+skills-lock.json
+
+# Dev notes (the PDF in plans/ is published, so only ignore the notes)
+plans/*.md
+PRODUCT.md
+
+# IDE
+.idea/
+*.iml
+
+# Unused images
+PhotoGallery/White.png
+PhotoGallery/black.png
+PhotoGallery/black1.png
+PhotoGallery/img.png
+PhotoGallery/whitesecret.png

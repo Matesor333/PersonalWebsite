@@ -15,6 +15,7 @@
             ${c.desc ? `<p>${c.desc}</p>` : ''}
             ${c.learned ? `<p class="learned">${c.learned}</p>` : ''}
             ${c.outcomes ? `<ul class="chips">${chips(c.outcomes)}</ul>` : ''}
+            ${R.report(c)}
         </article>`;
 
     const groups = document.body.dataset.page === 'rgu'

@@ -103,9 +103,9 @@ window.I18N_PACKS.sk = {
         'fit.2': '<strong>Posilňovňa.</strong> Nudná dôslednosť poráža občasné hrdinstvá.',
         'fit.3': '<strong>Gitara, teraz ukulele.</strong> Stále sa učím nový nástroj, zo začiatku zle, zámerne.',
 
-        'ask.h2.build': 'Hľadáte softvérového inžiniera, ktorý myslí na produkt?',
-        'ask.h2.business': 'Hľadáte Product Ownera, ktorý vie aj programovať?',
-        'ask.big': 'Pôsobím medzi Spojeným kráľovstvom a Slovenskom. Štúdium končím v roku 2027 a hľadám pozíciu absolventského softvérového inžiniera alebo Product Ownera. Napíšte mi na LinkedIne a dohodnime si hovor.',
+        'ask.h2.build': 'Hľadáte partnera, ktorý rozumie softvéru od základov?',
+        'ask.h2.business': 'Budujete niečo a potrebujete partnera, ktorý rozumie technológii aj biznisu?',
+        'ask.big': 'Pôsobím medzi Spojeným kráľovstvom a Slovenskom. Pracujem naprieč celým stackom, od strojového kódu a pamäte cez kybernetickú bezpečnosť a cloud až po produkt nad tým. Ak chcete niekoho, s kým budovať, či už tím, startup alebo projekt, napíšte mi na LinkedIne a dohodnime si hovor.',
         'ask.linkedin': 'Napíšte mi na LinkedIn',
 
         // course pages
@@ -139,6 +139,9 @@ window.I18N_PACKS.sk = {
         'js.here': 'Som tu',
         'js.courses': 'Predmety',
         'js.projects': 'Kľúčové projekty',
+        'js.close': 'Zavrieť',
+        'js.report.note': 'Moje hodnotenie k tomuto modulu: register rizík, bezpečnostné politiky vrátane politiky BYOD a revidovaná bezpečnostná roadmapa pre malú britskú SaaS firmu.',
+        'js.report.cta': 'Prečítať hodnotenie (PDF)',
 
         // project-details.html, secret-page.html
         'legacy.logo': 'Portfólio',
@@ -324,11 +327,6 @@ window.I18N_PACKS.sk = {
                         outcomes: ['Heuristické prehľadávanie', 'Modelovanie stavového priestoru', 'Splnenie obmedzení', 'Uvažovanie založené na pravidlách', 'Rozklad problému']
                     },
                     {
-                        desc: 'Techniky identifikácie zraniteľností, analýzy škodlivého softvéru a zavádzania bezpečných programátorských postupov',
-                        learned: 'Skúmal som princípy bezpečného programovania a prístupy k hodnoteniu bezpečnosti softvéru. Zoznámil som sa so statickou a dynamickou analýzou, základmi analýzy malvéru a základným reverzným inžinierstvom.',
-                        outcomes: ['Bezpečné programovanie', 'Hodnotenie zraniteľností', 'Statická analýza', 'Dynamická analýza', 'Základy reverzného inžinierstva', 'Modelovanie hrozieb']
-                    },
-                    {
                         desc: 'Praktické penetračné testovanie a zabezpečenie webových a mobilných aplikácií, vrátane analýzy bezpečnosti a súkromia dát v mobilných aplikáciách',
                         learned: 'Útočili sme na webovú stránku a mobilnú aplikáciu pomocou SQL injection, nahrávania škodlivých súborov, XSS a slovníkových útokov. Potom sme na základe vlastných zistení posilnili webovú aplikáciu aj webový server. Na záver sme analyzovali bezpečnosť a súkromie dát v mobilných aplikáciách.',
                         outcomes: ['SQL injection', 'Útoky cez nahrávanie súborov', 'XSS', 'Slovníkové útoky', 'Penetračné testovanie', 'Zabezpečenie webových aplikácií', 'Bezpečnosť webového servera', 'Bezpečnosť dát v mobilných aplikáciách', 'Analýza súkromia']
@@ -384,26 +382,30 @@ window.I18N_PACKS.sk = {
         ],
 
         STACK_LAYERS: [
-            {name: 'Strojový kód a teória', build: 'Turingove stroje, RAM stroje a automaty na FIIT; generátor variácií napísaný čisto ako kód Turingovho stroja.'},
+            {name: 'Strojový kód a teória', build: 'Turingove stroje, RAM stroje a automaty na FIIT.'},
             {name: 'Hardvér a logika', build: 'Sekvenčné logické obvody v Logisime (FIIT); mikrokontroléry a Arduino (RGU).'},
             {name: 'C a pamäť', build: 'Vlastný zreťazený zoznam a pole v C, simulácie RAM, pamäť spravovaná ručne (FIIT).'},
             {name: 'Operačné systémy', build: 'Procesy, virtualizácia, alokácia pamäte, skriptovanie OS, Bash a Docker (RGU).'},
             {name: 'Súbežnosť', build: 'Viacvláknová Java na FIIT aj RGU: paralelné vykonávanie a synchronizácia.'},
-            {name: 'Bezpečnosť', build: 'Software Security and Malware Analysis; Information Risk and Security Management (RGU).'},
+            {name: 'Bezpečnosť', build: 'Web and Mobile Security (penetračné testovanie a zabezpečenie); Information Risk and Security Management (RGU).'},
             {name: 'Dáta', build: 'Microsoft SQL, normalizácia a optimalizácia dotazov (RGU); MySQL, Supabase a Firebase vo vlastných projektoch.'},
-            {name: 'Web a API', build: 'Node.js, REST API a MongoDB (RGU); React; desktopová aplikácia v JavaFX.'},
+            {name: 'Web a API', build: 'Node.js, REST API a MongoDB (RGU); React.'},
             {name: 'Cloud a infraštruktúra', build: 'AWS a vlastný server, na ktorom beží alfa Elev8.'},
-            {name: 'AI a strojové učenie', build: 'Machine Learning a AI for Problem Solving (RGU); Natural Language Processing a Computer Vision v poslednom ročníku.'},
+            {name: 'AI a strojové učenie', build: 'Machine Learning a AI for Problem Solving (RGU); Natural Language Processing a Computer Vision v poslednom ročníku; vlastná CNN na detekciu rakoviny prsníka.'},
             {name: 'Produkt a biznis', build: 'Pirates Studies (product-market fit), Creative Design (dizajn zameraný na používateľa), Interdisciplinary Team Project a moje vlastné podniky.'}
         ],
 
         SIDE_PROJECTS: [
             {
-                name: 'Turingov stroj na variácie',
-                desc: 'Hlavolam v najčistejšom obmedzení: generátor variácií napísaný celý ako kód Turingovho stroja.',
-                stack: ['Kód Turingovho stroja'],
-                alt: 'Bežiaci Turingov stroj',
-                link: ['Spustiť']
+                name: 'CNN na detekciu rakoviny prsníka',
+                desc: 'Vlastná CNN, ktorá detekuje rakovinu prsníka vo vzorkách tkaniva lymfatických uzlín. Dosahuje 92 % presnosť a heatmapy Grad-CAM ukazujú, ktoré bunky ovplyvňujú každú predpoveď. Základný model bol trénovaný na 20 tisíc obrázkoch; teraz ho pretrénovávam so 180 tisíc ďalšími.',
+                stack: ['Python', 'CNN', 'Hlboké učenie', 'Grad-CAM', 'Počítačové videnie'],
+                zoom: {
+                    label: 'Zobraziť výstup Grad-CAM',
+                    title: 'Čo je Grad-CAM?',
+                    text: 'Grad-CAM ukazuje, kam sa neurónová sieť pozerá, keď sa rozhoduje. Predikciu sleduje späť až do poslednej konvolučnej vrstvy a nad vstup vykreslí heatmapu: červená označuje oblasti, ktoré posunuli model smerom k „nádor“, modrá tie, ktoré takmer nezáležali. Vďaka tomu si overím, že CNN reaguje na skutočné bunky, a nie na farbenie alebo pozadie. Nižšie: tie isté výrezy tkaniva cez moju vlastnú CNN a dotrénovaný ResNet50.',
+                    alt: 'Heatmapy Grad-CAM na výrezoch tkaniva lymfatických uzlín: porovnanie mojej vlastnej CNN s dotrénovaným ResNet50'
+                }
             },
             {
                 name: 'Sekvenčný logický obvod',
@@ -416,9 +418,8 @@ window.I18N_PACKS.sk = {
                 stack: ['C', 'Zreťazený zoznam', 'Pole', 'Simulácia RAM']
             },
             {
-                name: 'Softvér na tvorbu faktúr',
-                desc: 'Desktopový nástroj pre freelancerov: správa klientov, história a generovanie profesionálnych PDF faktúr so synchronizáciou do cloudu.',
-                alt: 'Ukážka softvéru na faktúry'
+                name: 'Self-hosted domáci server',
+                desc: 'Server postavený zo starého notebooku. Beží na ňom Fedora Server s Docker Compose, spravuje a streamuje moju mediálnu knižnicu cez Jellyfin a je dostupný odkiaľkoľvek cez Cloudflare Tunnel, Tailscale a Caddy.'
             }
         ]
     }

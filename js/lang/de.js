@@ -103,9 +103,9 @@ window.I18N_PACKS.de = {
         'fit.2': '<strong>Das Fitnessstudio.</strong> Langweilige Beständigkeit schlägt gelegentliches Heldentum.',
         'fit.3': '<strong>Gitarre, jetzt Ukulele.</strong> Ich lerne immer ein neues Instrument, am Anfang schlecht, mit Absicht.',
 
-        'ask.h2.build': 'Sie suchen einen Softwareentwickler, der das Produkt mitdenkt?',
-        'ask.h2.business': 'Sie suchen einen Product Owner, der auch bauen kann?',
-        'ask.big': 'Ich lebe zwischen Großbritannien und der Slowakei. Ich schließe 2027 mein Studium ab und suche eine Einstiegsrolle als Software Engineer oder Product Owner. Schreiben Sie mir auf LinkedIn, dann vereinbaren wir ein Gespräch.',
+        'ask.h2.build': 'Sie suchen einen Partner, der Software von Grund auf versteht?',
+        'ask.h2.business': 'Sie bauen etwas auf und brauchen einen Partner, der Technik und Business versteht?',
+        'ask.big': 'Ich lebe zwischen Großbritannien und der Slowakei. Ich arbeite über den gesamten Stack hinweg, vom Maschinencode und Speicher über Cybersicherheit und Cloud bis zum Produkt darüber. Wenn Sie jemanden zum Mitbauen suchen, ob Team, Startup oder Projekt, schreiben Sie mir auf LinkedIn, dann vereinbaren wir ein Gespräch.',
         'ask.linkedin': 'Schreiben Sie mir auf LinkedIn',
 
         // course pages
@@ -139,6 +139,9 @@ window.I18N_PACKS.de = {
         'js.here': 'Hier bin ich',
         'js.courses': 'Kurse',
         'js.projects': 'Schlüsselprojekte',
+        'js.close': 'Schließen',
+        'js.report.note': 'Meine Bewertung für dieses Modul: ein Risikoregister, Sicherheitsrichtlinien einschließlich einer BYOD-Richtlinie und eine überarbeitete Sicherheits-Roadmap für ein kleines britisches SaaS-Unternehmen.',
+        'js.report.cta': 'Bewertung lesen (PDF)',
 
         // project-details.html, secret-page.html
         'legacy.logo': 'Portfolio',
@@ -324,11 +327,6 @@ window.I18N_PACKS.de = {
                         outcomes: ['Heuristische Suche', 'Zustandsraummodellierung', 'Constraint Satisfaction', 'Regelbasiertes Schlussfolgern', 'Problemzerlegung']
                     },
                     {
-                        desc: 'Techniken zur Erkennung von Schwachstellen, zur Analyse von Schadsoftware und zur Umsetzung sicherer Programmierpraktiken',
-                        learned: 'Ich habe Prinzipien sicherer Programmierung und Ansätze zur Bewertung der Softwaresicherheit erkundet. Eingeführt wurden statische und dynamische Analyse sowie Grundlagen der Malware-Analyse und des Reverse Engineering.',
-                        outcomes: ['Sichere Programmierung', 'Schwachstellenbewertung', 'Statische Analyse', 'Dynamische Analyse', 'Grundlagen des Reverse Engineering', 'Bedrohungsmodellierung']
-                    },
-                    {
                         desc: 'Praktische Penetrationstests und Absicherung von Web- und Mobilanwendungen sowie Analyse von Datensicherheit und Datenschutz in mobilen Apps',
                         learned: 'Wir haben eine Website und eine mobile App mit SQL-Injection, bösartigen Datei-Uploads, XSS und Wörterbuchangriffen angegriffen und anschließend Webanwendung und Webserver anhand unserer eigenen Erkenntnisse abgesichert. Zum Abschluss haben wir Datensicherheit und Datenschutz mobiler Apps analysiert.',
                         outcomes: ['SQL-Injection', 'Angriffe über Datei-Uploads', 'XSS', 'Wörterbuchangriffe', 'Penetrationstests', 'Absicherung von Webanwendungen', 'Webserver-Sicherheit', 'Datensicherheit mobiler Apps', 'Datenschutzanalyse']
@@ -384,26 +382,30 @@ window.I18N_PACKS.de = {
         ],
 
         STACK_LAYERS: [
-            {name: 'Maschinencode und Theorie', build: 'Turingmaschinen, RAM-Maschinen und Automaten an der FIIT; ein Variationsgenerator, geschrieben als reiner Turingmaschinen-Code.'},
+            {name: 'Maschinencode und Theorie', build: 'Turingmaschinen, RAM-Maschinen und Automaten an der FIIT.'},
             {name: 'Hardware und Logik', build: 'Sequentielle Schaltungen in Logisim (FIIT); Mikrocontroller und Arduino (RGU).'},
             {name: 'C und Speicher', build: 'Meine eigene verkettete Liste und Array-Liste in C, RAM-Simulationen, Speicher von Hand verwaltet (FIIT).'},
             {name: 'Betriebssysteme', build: 'Prozesse, Virtualisierung, Speicherzuweisung, Betriebssystem-Skripting, Bash und Docker (RGU).'},
             {name: 'Nebenläufigkeit', build: 'Multithreading in Java an der FIIT und der RGU: parallele Ausführung und Synchronisation.'},
-            {name: 'Sicherheit', build: 'Software Security and Malware Analysis; Information Risk and Security Management (RGU).'},
+            {name: 'Sicherheit', build: 'Web and Mobile Security (Penetrationstests und Absicherung); Information Risk and Security Management (RGU).'},
             {name: 'Daten', build: 'Microsoft SQL, Normalisierung und Abfrageoptimierung (RGU); MySQL, Supabase und Firebase in meinen Projekten.'},
-            {name: 'Web und APIs', build: 'Node.js, REST-APIs und MongoDB (RGU); React; eine JavaFX-Desktop-App.'},
+            {name: 'Web und APIs', build: 'Node.js, REST-APIs und MongoDB (RGU); React.'},
             {name: 'Cloud und Infrastruktur', build: 'AWS und mein eigener Server, auf dem die Elev8-Alpha läuft.'},
-            {name: 'KI und maschinelles Lernen', build: 'Machine Learning und AI for Problem Solving (RGU); Natural Language Processing und Computer Vision im Abschlussjahr.'},
+            {name: 'KI und maschinelles Lernen', build: 'Machine Learning und AI for Problem Solving (RGU); Natural Language Processing und Computer Vision im Abschlussjahr; mein eigenes CNN zur Brustkrebserkennung.'},
             {name: 'Produkt und Business', build: 'Pirates Studies (Product-Market-Fit), Creative Design (nutzerzentriert), Interdisciplinary Team Project und meine eigenen Ventures.'}
         ],
 
         SIDE_PROJECTS: [
             {
-                name: 'Variations-Turingmaschine',
-                desc: 'Ein Rätsel unter extremster Einschränkung: ein Variationsgenerator, der komplett als Turingmaschinen-Code geschrieben ist.',
-                stack: ['Turingmaschinen-Code'],
-                alt: 'Laufende Turingmaschine',
-                link: ['Ausführen']
+                name: 'CNN zur Brustkrebserkennung',
+                desc: 'Ein eigenes CNN, das Brustkrebs in Gewebeproben von Lymphknoten erkennt. Es erreicht 92 % Genauigkeit, und Grad-CAM-Heatmaps zeigen, welche Zellen jede Vorhersage bestimmen. Das Basismodell wurde mit 20.000 Bildern trainiert; jetzt trainiere ich es mit 180.000 weiteren neu.',
+                stack: ['Python', 'CNN', 'Deep Learning', 'Grad-CAM', 'Computer Vision'],
+                zoom: {
+                    label: 'Grad-CAM-Ausgabe ansehen',
+                    title: 'Was ist Grad-CAM?',
+                    text: 'Grad-CAM zeigt, worauf ein neuronales Netz bei einer Entscheidung achtet. Es verfolgt die Vorhersage bis zur letzten Faltungsschicht zurück und legt eine Heatmap über die Eingabe: Rot markiert die Bereiche, die das Modell Richtung „Tumor“ geschoben haben, Blau die, die kaum eine Rolle spielten. So prüfe ich, dass das CNN auf echte Zellen reagiert und nicht auf Färbung oder Hintergrund. Unten: dieselben Gewebeausschnitte durch mein eigenes CNN und ein feinabgestimmtes ResNet50.',
+                    alt: 'Grad-CAM-Heatmaps auf Lymphknoten-Gewebeausschnitten: Vergleich meines eigenen CNN mit einem feinabgestimmten ResNet50'
+                }
             },
             {
                 name: 'Sequentielle Schaltung',
@@ -416,9 +418,8 @@ window.I18N_PACKS.de = {
                 stack: ['C', 'Verkettete Liste', 'Array-Liste', 'RAM-Simulation']
             },
             {
-                name: 'Software zur Rechnungserstellung',
-                desc: 'Ein Desktop-Tool für Freelancer: Kunden verwalten, Verlauf nachverfolgen und professionelle PDF-Rechnungen mit Cloud-Sync erzeugen.',
-                alt: 'Demo der Rechnungssoftware'
+                name: 'Selbst gehosteter Heimserver',
+                desc: 'Ein Server aus einem alten Laptop. Darauf läuft Fedora Server mit Docker Compose, er verwaltet und streamt meine Mediathek mit Jellyfin und ist über Cloudflare Tunnel, Tailscale und Caddy von überall erreichbar.'
             }
         ]
     }

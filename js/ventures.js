@@ -42,26 +42,31 @@ window.VENTURES = [
 
 // Ordered lowest level first. `build` = what I learned/did, `biz` = why it matters when owning a product.
 window.STACK_LAYERS = [
-    {name: 'Machine code & theory', build: 'Turing machines, RAM machines and automata at FIIT; a variation generator written as pure Turing machine code.'},
+    {name: 'Machine code & theory', build: 'Turing machines, RAM machines and automata at FIIT.'},
     {name: 'Hardware & logic', build: 'Sequential logic circuits in Logisim (FIIT); microcontrollers and Arduino (RGU).'},
     {name: 'C & memory', build: 'My own linked list and array list in C, RAM simulations, memory managed by hand (FIIT).'},
     {name: 'Operating systems', build: 'Processes, virtualization, memory allocation, OS scripting, Bash and Docker (RGU).'},
     {name: 'Concurrency', build: 'Multithreaded Java at FIIT and RGU: parallel execution and synchronization.'},
-    {name: 'Security', build: 'Software Security and Malware Analysis; Information Risk and Security Management (RGU).'},
+    {name: 'Security', build: 'Web and Mobile Security (penetration testing and hardening); Information Risk and Security Management (RGU).'},
     {name: 'Data', build: 'Microsoft SQL, normalisation and query optimisation (RGU); MySQL, Supabase and Firebase in my projects.'},
-    {name: 'Web & APIs', build: 'Node.js, REST APIs and MongoDB (RGU); React; a JavaFX desktop app.'},
+    {name: 'Web & APIs', build: 'Node.js, REST APIs and MongoDB (RGU); React.'},
     {name: 'Cloud & infrastructure', build: 'AWS, and my own server hosting the Elev8 alpha.'},
-    {name: 'AI & machine learning', build: 'Machine Learning and AI for Problem Solving (RGU); Natural Language Processing and Computer Vision in my final year.'},
+    {name: 'AI & machine learning', build: 'Machine Learning and AI for Problem Solving (RGU); Natural Language Processing and Computer Vision in my final year; my own CNN for breast cancer detection.'},
     {name: 'Product & business', build: 'Pirates Studies (product-market fit), Creative Design (user-centred), Interdisciplinary Team Project, and my own ventures.'}
 ];
 
 window.SIDE_PROJECTS = [
     {
-        name: 'Variation Turing Machine',
-        desc: 'A puzzle in the purest constraint: a variation generator written entirely as Turing machine code.',
-        stack: ['Turing machine code'],
-        img: 'PhotoGallery/Video Project 5.gif', alt: 'Turing machine running',
-        link: ['Run it', 'https://turingmachine.io/']
+        name: 'Breast Cancer Detection CNN',
+        desc: 'A custom CNN that detects breast cancer in lymph node tissue samples. It reaches 92% accuracy, and the Grad-CAM heatmaps show which cells drive each prediction. The baseline was trained on 20K images; I am now retraining it with 180K more.',
+        stack: ['Python', 'CNN', 'Deep learning', 'Grad-CAM', 'Computer vision'],
+        zoom: {
+            label: 'View Grad-CAM output',
+            title: 'What is Grad-CAM?',
+            text: 'Grad-CAM shows where a neural network looks when it makes a decision. It follows the prediction back to the last convolutional layer and paints a heatmap over the input: red marks the regions that pushed the model towards "tumour", blue the ones that barely mattered. It lets me check that the CNN reacts to real cells and not to staining or background. Below: the same tissue patches through my custom CNN and a fine-tuned ResNet50.',
+            src: 'PhotoGallery/gradcam.png',
+            alt: 'Grad-CAM heatmaps on lymph node tissue patches, comparing my custom CNN with a fine-tuned ResNet50'
+        }
     },
     {
         name: 'Sequential Logic Circuit',
@@ -74,9 +79,8 @@ window.SIDE_PROJECTS = [
         stack: ['C', 'Linked list', 'Array list', 'RAM simulation']
     },
     {
-        name: 'Invoice Creation Software',
-        desc: 'A desktop tool for freelancers: manage clients, track history and generate professional PDF invoices with cloud sync.',
-        stack: ['Java', 'JavaFX', 'Supabase', 'REST API', 'iText7', 'Jackson', 'Maven'],
-        img: 'PhotoGallery/InvoiceMakerVideo.gif', alt: 'Invoice software demo'
+        name: 'Self-Hosted Home Server',
+        desc: 'A server built from an old laptop. It runs Fedora Server with Docker Compose, manages and streams my media library with Jellyfin, and is reachable from anywhere through Cloudflare Tunnel, Tailscale and Caddy.',
+        stack: ['ASUS K513E', 'Raspberry Pi 5', 'Fedora Server', 'Docker Engine', 'Docker Compose', 'Jellyfin', 'Cloudflare Tunnel', 'Tailscale', 'Caddy']
     }
 ];
