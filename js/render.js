@@ -31,9 +31,35 @@ window.R = (() => {
             </div>
         </article>`;
     };
-    // A course's own written report (PDF) opens in a new tab.
+    // A course's own written report (PDF).
     const report = c => c.report ? `
-        <p class="report">${t('js.report.note', 'My assessment for this module: a risk register, security policies including a BYOD policy, and a revised security roadmap for a small UK SaaS company.')}</p>
-        <p><a class="pill-btn" href="${c.report}" target="_blank" rel="noopener noreferrer">${t('js.report.cta', 'Read the assessment (PDF)')} <span aria-hidden="true">↗</span></a></p>` : '';
+        <p class="report">${c.reportNote}</p>
+        <p><a class="pill-btn" href="${c.report}" target="_blank" rel="noopener noreferrer" data-reader="${c.name}">${t('js.report.cta', 'Read the report (PDF)')}</a></p>` : '';
+
+    // Reports open in a reader on the same page. Phones and browsers without a built-in PDF viewer
+    // can't show a multi-page PDF in a frame, so there the link just opens normally.
+    let reader;
+    document.addEventListener('click', e => {
+        const a = e.target.closest('a[data-reader]');
+        if (!a || !navigator.pdfViewerEnabled || matchMedia('(pointer: coarse)').matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        if (!reader) {
+            reader = document.createElement('dialog');
+            reader.className = 'zoom reader';
+            reader.innerHTML = `<button type="button" class="zoom-close" aria-label="${t('js.close', 'Close')}">×</button>
+                <h3></h3><p><a class="arrow-link" target="_blank" rel="noopener noreferrer">${t('js.report.tab', 'Open in new tab')}<span aria-hidden="true">↗</span></a></p>`;
+            reader.addEventListener('click', ev => { if (ev.target === reader || ev.target.closest('.zoom-close')) reader.close(); });
+            document.body.append(reader);
+        }
+        // a fresh frame each time: changing an existing frame's src would add to the Back button history
+        reader.querySelector('iframe')?.remove();
+        const frame = document.createElement('iframe');
+        frame.title = a.dataset.reader;
+        frame.src = a.getAttribute('href');
+        reader.querySelector('h3').textContent = a.dataset.reader;
+        reader.querySelector('p a').href = a.getAttribute('href');
+        reader.append(frame);
+        reader.showModal();
+    });
     return {val, chips, link, venture, report};
 })();

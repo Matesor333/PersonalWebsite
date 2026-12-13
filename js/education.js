@@ -179,7 +179,8 @@ window.EDU_RGU = [
    {
     "name": "Operating Systems",
     "area": ["computing","security"],
-    "onRequest": true,
+    "report": "plans/Cm_2134_Assesment_anonymised.pdf",
+    "reportNote": "My report for this module: the efficiency and security of virtualisation, plus Bash scripts for user permissions and scheduled backups.",
     "desc": "Principles of operating system design, virtualization, process management, memory allocation, OS scripting, and Docker.",
     "grade": "A",
     "learned": "Covered principles of modern operating systems: process and memory management, file systems, and resource scheduling in both standalone and cloud environments. Worked with virtualization platforms, containers such as Docker, and cloud infrastructures to understand large-scale deployment, monitoring, and maintenance. Practiced OS-level scripting (Bash on UBUNTU) , automation (cron), backup strategies, and security/access control to manage real servers and virtual instances safely.",
@@ -352,6 +353,7 @@ window.EDU_RGU = [
     "name": "Information Risk and Security Management",
     "area": ["security"],
     "report": "plans/Anonymised_Assessment_3114.pdf",
+    "reportNote": "My assessment for this module: a risk register, security policies including a BYOD policy, and a revised security roadmap for a small UK SaaS company.",
     "desc": "Strategies for identifying, assessing, and mitigating information security risks in organizations",
     "grade": "A",
     "learned": "Focused on identifying, assessing, and managing information security risks while aligning technical controls with business needs. Studied risk assessment frameworks, security policies, and mitigation strategies (aligned with industry practices like NIST).",
@@ -411,7 +413,8 @@ window.EDU_RGU = [
    {
     "name": "Web and Mobile Security",
     "area": ["security"],
-    "onRequest": true,
+    "report": "plans/WebAndMobileSecurity_anonymised.pdf",
+    "reportNote": "My report for this module: attacking and then hardening a web application in a local lab, and a privacy review of three mobile apps.",
     "desc": "Hands-on penetration testing and hardening of web and mobile applications, plus mobile app data security and privacy analysis",
     "grade": "A",
     "learned": "Attacked a website and a mobile app using SQL injection, malicious file upload, XSS and dictionary attacks, then reinforced the web application and web server based on our own findings. Finished by analysing mobile app data security and privacy.",

@@ -140,8 +140,8 @@ window.I18N_PACKS.de = {
         'js.courses': 'Kurse',
         'js.projects': 'Schlüsselprojekte',
         'js.close': 'Schließen',
-        'js.report.note': 'Meine Bewertung für dieses Modul: ein Risikoregister, Sicherheitsrichtlinien einschließlich einer BYOD-Richtlinie und eine überarbeitete Sicherheits-Roadmap für ein kleines britisches SaaS-Unternehmen.',
-        'js.report.cta': 'Bewertung lesen (PDF)',
+        'js.report.cta': 'Bericht lesen (PDF)',
+        'js.report.tab': 'In neuem Tab öffnen',
 
         // project-details.html, secret-page.html
         'legacy.logo': 'Portfolio',
@@ -252,6 +252,7 @@ window.I18N_PACKS.de = {
                 y: 'Jahr 2 · Entwicklung',
                 courses: [
                     {
+                        reportNote: 'Mein Bericht zu diesem Modul: Effizienz und Sicherheit der Virtualisierung sowie Bash-Skripte für Benutzerrechte und geplante Backups.',
                         desc: 'Prinzipien des Betriebssystementwurfs, Virtualisierung, Prozessverwaltung, Speicherzuweisung, Betriebssystem-Skripting und Docker.',
                         learned: 'Behandelt wurden die Prinzipien moderner Betriebssysteme: Prozess- und Speicherverwaltung, Dateisysteme und Ressourcenplanung, sowohl eigenständig als auch in Cloud-Umgebungen. Ich habe mit Virtualisierungsplattformen, Containern wie Docker und Cloud-Infrastrukturen gearbeitet, um Bereitstellung, Überwachung und Wartung im großen Maßstab zu verstehen. Geübt habe ich Skripting auf Betriebssystemebene (Bash unter UBUNTU), Automatisierung (cron), Backup-Strategien sowie Sicherheit und Zugriffskontrolle, um echte Server und virtuelle Instanzen sicher zu verwalten.',
                         outcomes: ['Bash-Skripting', 'Cron-Jobs', 'Virtualisierung', 'Cloud-Verwaltung', 'Docker', 'Prozessverwaltung', 'Speicherverwaltung', 'Sicherung und Wiederherstellung', 'Betriebssystemsicherheit und Zugriffskontrolle']
@@ -307,6 +308,7 @@ window.I18N_PACKS.de = {
                         outcomes: ['Überwachtes Lernen', 'Datenaufbereitung', 'Aufteilung in Trainings-, Validierungs- und Testdaten', 'Modellbewertung', 'SVM', 'Bewusstsein für Overfitting', 'Vergleich anhand von Metriken']
                     },
                     {
+                        reportNote: 'Meine Bewertung für dieses Modul: ein Risikoregister, Sicherheitsrichtlinien einschließlich einer BYOD-Richtlinie und eine überarbeitete Sicherheits-Roadmap für ein kleines britisches SaaS-Unternehmen.',
                         desc: 'Strategien zur Identifizierung, Bewertung und Minderung von Informationssicherheitsrisiken in Organisationen',
                         learned: 'Der Fokus lag darauf, Informationssicherheitsrisiken zu erkennen, zu bewerten und zu steuern und technische Maßnahmen an den Geschäftsanforderungen auszurichten. Ich habe Rahmenwerke zur Risikobewertung, Sicherheitsrichtlinien und Minderungsstrategien studiert (angelehnt an Industriepraxis wie NIST).',
                         outcomes: ['Risikobewertung', 'Bedrohungs- und Schwachstellenanalyse', 'Sicherheitsmaßnahmen', 'Planung von Gegenmaßnahmen', 'Governance und Richtlinien', 'Compliance und Standards', 'Rahmenwerke im Stil von NIST']
@@ -327,6 +329,7 @@ window.I18N_PACKS.de = {
                         outcomes: ['Heuristische Suche', 'Zustandsraummodellierung', 'Constraint Satisfaction', 'Regelbasiertes Schlussfolgern', 'Problemzerlegung']
                     },
                     {
+                        reportNote: 'Mein Bericht zu diesem Modul: Angriff auf eine Webanwendung in einem lokalen Labor und ihre anschließende Absicherung sowie eine Datenschutzprüfung von drei mobilen Apps.',
                         desc: 'Praktische Penetrationstests und Absicherung von Web- und Mobilanwendungen sowie Analyse von Datensicherheit und Datenschutz in mobilen Apps',
                         learned: 'Wir haben eine Website und eine mobile App mit SQL-Injection, bösartigen Datei-Uploads, XSS und Wörterbuchangriffen angegriffen und anschließend Webanwendung und Webserver anhand unserer eigenen Erkenntnisse abgesichert. Zum Abschluss haben wir Datensicherheit und Datenschutz mobiler Apps analysiert.',
                         outcomes: ['SQL-Injection', 'Angriffe über Datei-Uploads', 'XSS', 'Wörterbuchangriffe', 'Penetrationstests', 'Absicherung von Webanwendungen', 'Webserver-Sicherheit', 'Datensicherheit mobiler Apps', 'Datenschutzanalyse']

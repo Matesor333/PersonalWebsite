@@ -140,8 +140,8 @@ window.I18N_PACKS.sk = {
         'js.courses': 'Predmety',
         'js.projects': 'Kľúčové projekty',
         'js.close': 'Zavrieť',
-        'js.report.note': 'Moje hodnotenie k tomuto modulu: register rizík, bezpečnostné politiky vrátane politiky BYOD a revidovaná bezpečnostná roadmapa pre malú britskú SaaS firmu.',
-        'js.report.cta': 'Prečítať hodnotenie (PDF)',
+        'js.report.cta': 'Prečítať správu (PDF)',
+        'js.report.tab': 'Otvoriť na novej karte',
 
         // project-details.html, secret-page.html
         'legacy.logo': 'Portfólio',
@@ -252,6 +252,7 @@ window.I18N_PACKS.sk = {
                 y: '2. ročník · Rozvoj',
                 courses: [
                     {
+                        reportNote: 'Moja správa k tomuto modulu: efektivita a bezpečnosť virtualizácie a k tomu Bash skripty na používateľské oprávnenia a plánované zálohy.',
                         desc: 'Princípy návrhu operačných systémov, virtualizácia, správa procesov, alokácia pamäte, skriptovanie OS a Docker.',
                         learned: 'Prebrali sme princípy moderných operačných systémov: správu procesov a pamäte, súborové systémy a plánovanie zdrojov v samostatných aj cloudových prostrediach. Pracoval som s virtualizačnými platformami, kontajnermi ako Docker a cloudovou infraštruktúrou, aby som pochopil nasadzovanie, monitorovanie a údržbu vo veľkom. Precvičil som si skriptovanie na úrovni OS (Bash na UBUNTU), automatizáciu (cron), zálohovacie stratégie a bezpečnosť a riadenie prístupu pri bezpečnej správe reálnych serverov a virtuálnych inštancií.',
                         outcomes: ['Skriptovanie v Bashi', 'Úlohy cron', 'Virtualizácia', 'Správa cloudu', 'Docker', 'Správa procesov', 'Správa pamäte', 'Zálohovanie a obnova', 'Bezpečnosť OS a riadenie prístupu']
@@ -307,6 +308,7 @@ window.I18N_PACKS.sk = {
                         outcomes: ['Učenie s učiteľom', 'Príprava dát', 'Rozdelenie na trénovaciu, validačnú a testovaciu množinu', 'Vyhodnotenie modelov', 'SVM', 'Povedomie o preučení', 'Porovnávanie podľa metrík']
                     },
                     {
+                        reportNote: 'Moje hodnotenie k tomuto modulu: register rizík, bezpečnostné politiky vrátane politiky BYOD a revidovaná bezpečnostná roadmapa pre malú britskú SaaS firmu.',
                         desc: 'Stratégie identifikácie, hodnotenia a zmierňovania rizík informačnej bezpečnosti v organizáciách',
                         learned: 'Zameral som sa na identifikáciu, hodnotenie a riadenie rizík informačnej bezpečnosti pri zosúladení technických opatrení s potrebami biznisu. Študoval som rámce hodnotenia rizík, bezpečnostné politiky a stratégie zmierňovania (v súlade s praxou, napr. NIST).',
                         outcomes: ['Hodnotenie rizík', 'Analýza hrozieb a zraniteľností', 'Bezpečnostné opatrenia', 'Plánovanie zmierňovania', 'Riadenie a politiky', 'Súlad a štandardy', 'Rámce v štýle NIST']
@@ -327,6 +329,7 @@ window.I18N_PACKS.sk = {
                         outcomes: ['Heuristické prehľadávanie', 'Modelovanie stavového priestoru', 'Splnenie obmedzení', 'Uvažovanie založené na pravidlách', 'Rozklad problému']
                     },
                     {
+                        reportNote: 'Moja správa k tomuto modulu: útok na webovú aplikáciu v lokálnom laboratóriu a jej následné zabezpečenie a posúdenie súkromia troch mobilných aplikácií.',
                         desc: 'Praktické penetračné testovanie a zabezpečenie webových a mobilných aplikácií, vrátane analýzy bezpečnosti a súkromia dát v mobilných aplikáciách',
                         learned: 'Útočili sme na webovú stránku a mobilnú aplikáciu pomocou SQL injection, nahrávania škodlivých súborov, XSS a slovníkových útokov. Potom sme na základe vlastných zistení posilnili webovú aplikáciu aj webový server. Na záver sme analyzovali bezpečnosť a súkromie dát v mobilných aplikáciách.',
                         outcomes: ['SQL injection', 'Útoky cez nahrávanie súborov', 'XSS', 'Slovníkové útoky', 'Penetračné testovanie', 'Zabezpečenie webových aplikácií', 'Bezpečnosť webového servera', 'Bezpečnosť dát v mobilných aplikáciách', 'Analýza súkromia']
