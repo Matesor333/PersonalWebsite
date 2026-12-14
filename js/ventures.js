@@ -74,9 +74,9 @@ window.SIDE_PROJECTS = [
         stack: ['Logisim', 'Digital logic']
     },
     {
-        name: 'Data Structures & RAM Simulation in C',
-        desc: 'Memory costs real time and money. I learned that by managing it by hand.',
-        stack: ['C', 'Linked list', 'Array list', 'RAM simulation']
+        name: 'Whisper for Slovak Medical Speech',
+        desc: 'Fine-tuning Whisper small on Slovak and medical terminology, so speech-to-text can fit on a small single-board computer. I gather publicly available medical lectures, transcribe them with Whisper large-v3, fix the mistakes in the output and train the small model on the result.',
+        stack: ['Python', 'Whisper large-v3', 'Whisper small', 'Fine-tuning', 'Speech-to-text', 'SBC']
     },
     {
         name: 'Self-Hosted Home Server',

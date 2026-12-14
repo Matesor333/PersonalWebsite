@@ -4,7 +4,7 @@ window.I18N_PACKS = window.I18N_PACKS || {};
 window.I18N_PACKS.de = {
     ui: {
         'meta.title': 'Matus Illith — Softwareentwickler, vom Maschinencode bis zum Business Case',
-        'meta.desc': 'Matus Illith: Softwareentwickler, der das Programmieren vom Maschinencode aus über Systeme, Sicherheit und Cloud gelernt hat und darum herum Produkte und Unternehmen aufbaut. Gesucht: eine Einstiegsstelle als Softwareentwickler oder Product Owner.',
+        'meta.desc': 'Matus Illith: Softwareentwickler, der das Programmieren vom Maschinencode aus über Systeme, Sicherheit und Cloud gelernt hat und darum herum Produkte und Unternehmen aufbaut.',
         'skip': 'Zum Inhalt springen',
         'nav.label': 'Abschnitte',
         'nav.gap': 'Die Lücke',
@@ -46,12 +46,12 @@ window.I18N_PACKS.de = {
         'cover.lede.business': 'Ich bin Softwareentwickler und baue das Produkt und das Geschäft drumherum: Ich spreche mit den Menschen, die es nutzen werden, entscheide, was zuerst gebaut wird, und schreibe den Code dann selbst.',
         'cover.see.stack': 'Sehen Sie, was ich gelernt habe <span aria-hidden="true">↓</span>',
         'cover.see.ventures': 'Zu den Ventures <span aria-hidden="true">↓</span>',
-        'cover.meta': 'Matus Illith · BSc (Hons) Computer Science, Robert Gordon University, Aberdeen · Abschluss 2027 · auf der Suche nach einer Einstiegsstelle als Softwareentwickler oder Product Owner',
+        'cover.meta': 'Matus Illith · BSc (Hons) Computer Science, Robert Gordon University, Aberdeen · Abschluss 2027',
         'cover.hint.build': 'Sie lesen zuerst die Technik-Seite. Wechseln Sie zu Business, wenn Sie mit den Unternehmen und den Menschen dahinter beginnen möchten.',
         'cover.hint.business': 'Sie lesen zuerst die Business-Seite. Wechseln Sie zu Technik, wenn Sie mit Engineering und Ausbildung beginnen möchten.',
 
         'problem.h2': 'Die meisten Produkte bleiben in der Lücke zwischen dem, was das Geschäft braucht, und dem, was die Technik baut, stecken.',
-        'problem.big': 'Jemand muss diese Lücke besetzen: die Menschen verstehen, die das Produkt nutzen werden, und das System gut genug kennen, um zu wissen, was günstig und was teuer ist. Darauf bereite ich mich vor, und das tue ich in meinen eigenen Projekten.',
+        'problem.big': 'Jemand muss diese Lücke besetzen: die Menschen verstehen, die das Produkt nutzen werden, und das System gut genug kennen, um zu wissen, was günstig und was teuer ist. Genau das tue ich in meinen eigenen Projekten.',
 
         'profile.alt': 'Porträt von Matus Illith',
         'profile.h2': 'Eine Person auf beiden Seiten des Tisches.',
@@ -416,9 +416,8 @@ window.I18N_PACKS.de = {
                 stack: ['Logisim', 'Digitale Logik']
             },
             {
-                name: 'Datenstrukturen und RAM-Simulation in C',
-                desc: 'Speicher kostet echte Zeit und echtes Geld. Das habe ich gelernt, indem ich ihn von Hand verwaltet habe.',
-                stack: ['C', 'Verkettete Liste', 'Array-Liste', 'RAM-Simulation']
+                name: 'Whisper für slowakische Medizinsprache',
+                desc: 'Ich trainiere Whisper small auf Slowakisch und medizinische Fachbegriffe nach, damit die Spracherkennung auf einen kleinen Einplatinencomputer passt. Dafür sammle ich öffentlich verfügbare medizinische Vorlesungen, transkribiere sie mit Whisper large-v3, korrigiere die Fehler und trainiere das kleine Modell mit dem Ergebnis.'
             },
             {
                 name: 'Selbst gehosteter Heimserver',

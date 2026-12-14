@@ -4,7 +4,7 @@ window.I18N_PACKS = window.I18N_PACKS || {};
 window.I18N_PACKS.sk = {
     ui: {
         'meta.title': 'Matus Illith — Softvérový inžinier, od strojového kódu po biznis prípad',
-        'meta.desc': 'Matus Illith: softvérový inžinier, ktorý sa programovať naučil od strojového kódu cez systémy, bezpečnosť a cloud a ktorý okolo toho buduje produkty a podniky. Hľadá pozíciu absolventského softvérového inžiniera alebo Product Ownera.',
+        'meta.desc': 'Matus Illith: softvérový inžinier, ktorý sa programovať naučil od strojového kódu cez systémy, bezpečnosť a cloud a ktorý okolo toho buduje produkty a podniky.',
         'skip': 'Preskočiť na obsah',
         'nav.label': 'Sekcie',
         'nav.gap': 'Medzera',
@@ -46,12 +46,12 @@ window.I18N_PACKS.sk = {
         'cover.lede.business': 'Som softvérový inžinier, ktorý buduje produkt aj podnikanie okolo neho: rozprávam sa s ľuďmi, ktorí ho budú používať, rozhodujem, čo sa postaví ako prvé, a kód potom napíšem sám.',
         'cover.see.stack': 'Pozrite, čo som sa naučil <span aria-hidden="true">↓</span>',
         'cover.see.ventures': 'Pozrite si podniky <span aria-hidden="true">↓</span>',
-        'cover.meta': 'Matus Illith · BSc (Hons) Computer Science, Robert Gordon University, Aberdeen · štúdium končím v roku 2027 · hľadám pozíciu absolventského softvérového inžiniera alebo Product Ownera',
+        'cover.meta': 'Matus Illith · BSc (Hons) Computer Science, Robert Gordon University, Aberdeen · štúdium končím v roku 2027',
         'cover.hint.build': 'Čítate najprv inžiniersku stranu. Prepnite na Biznis, ak chcete začať podnikmi a ľuďmi, s ktorými som ich budoval.',
         'cover.hint.business': 'Čítate najprv biznis stranu. Prepnite na Vývoj, ak chcete začať inžinierstvom a vzdelaním, ktoré za tým stoja.',
 
         'problem.h2': 'Väčšina produktov uviazne v medzere medzi tým, čo potrebuje biznis, a tým, čo inžinieri postavia.',
-        'problem.big': 'Niekto musí túto medzeru vlastniť: rozumieť ľuďom, ktorí produkt budú používať, aj samotnému systému natoľko, aby vedel, čo je lacné a čo drahé. Na túto prácu sa pripravujem a robím ju na vlastných projektoch.',
+        'problem.big': 'Niekto musí túto medzeru vlastniť: rozumieť ľuďom, ktorí produkt budú používať, aj samotnému systému natoľko, aby vedel, čo je lacné a čo drahé. Túto prácu robím na vlastných projektoch.',
 
         'profile.alt': 'Portrét: Matus Illith',
         'profile.h2': 'Jeden človek na oboch stranách stola.',
@@ -416,9 +416,8 @@ window.I18N_PACKS.sk = {
                 stack: ['Logisim', 'Digitálna logika']
             },
             {
-                name: 'Dátové štruktúry a simulácia RAM v C',
-                desc: 'Pamäť stojí reálny čas a peniaze. Naučil som sa to tým, že som ju spravoval ručne.',
-                stack: ['C', 'Zreťazený zoznam', 'Pole', 'Simulácia RAM']
+                name: 'Whisper pre slovenskú medicínsku reč',
+                desc: 'Dolaďujem Whisper small na slovenčinu a lekársku terminológiu, aby sa prepis reči zmestil na malý jednodoskový počítač. Zbieram verejne dostupné lekárske prednášky, prepisujem ich cez Whisper large-v3, opravujem chyby v prepisoch a na výsledku trénujem malý model.'
             },
             {
                 name: 'Self-hosted domáci server',
